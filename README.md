@@ -27,7 +27,7 @@
 | Project | What it is | Stack |
 |---|---|---|
 | [**maquinandocoser.com**](https://maquinandocoser.com) | Production e-commerce catalog for a sewing-machine business: SEO, monitoring, incident response | Next.js · TypeScript · Supabase · Vercel |
-| **Porky** _(private repo)_ | Personal finance iOS app: expenses, recurring movements and reminders, receipt OCR scanner, backups and spending insights | Swift · SwiftUI · SwiftData · Vision |
+| [**Porky**](https://github.com/TorresSancheZ/Porky-app) | Personal finance iOS app: expenses, recurring movements and reminders, receipt OCR scanner, backups and spending insights | Swift · SwiftUI · SwiftData · Vision |
 | **MaquinandoCoser app** _(private repo)_ | Mobile app for the same business, in development | React Native · TypeScript |
 
 ### Currently
